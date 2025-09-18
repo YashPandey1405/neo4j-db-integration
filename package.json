@@ -1,0 +1,17 @@
+{
+  "name": "009_graph-databases",
+  "version": "1.0.0",
+  "description": "An Basic Repo To Practice Graph Databases Via Neo4j And Docker Images",
+  "license": "ISC",
+  "author": "Yash Pandey",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "mem0ai": "^2.1.38",
+    "openai": "^5.21.0"
+  }
+}
